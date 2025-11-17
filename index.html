@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>My To-Do</title>
+    
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link rel="icon" type="image/png" href="Modern Gradient _T_ Icon.png" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsivestyle.css" />
+  </head>
+
+  <body>
+    <!-- Loader -->
+    <div id="loader" class="loader-preview-content">
+      <div class="loader-text">My To-Do</div>
+      <div class="loader-dots"><span></span><span></span><span></span></div>
+    </div>
+
+    <!-- Custom Alert Box -->
+    <div id="alert-container" class="alert-container"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="logo">My To-Do</h1>
+      </div>
+    </header>
+
+    <main class="container main-area">
+      <section class="todo-card">
+        <form id="todo-form" class="todo-form" onsubmit="return false;">
+          <label for="new-task" class="visually-hidden">New Task</label>
+          <input
+            type="text"
+            id="new-task"
+            class="task-input"
+            placeholder="Add a new task"
+            autocomplete="off"
+          />
+          <button type="button" id="add-btn" class="hvr-radial-out">Add</button>
+        </form>
+
+        <div class="filters">
+          <button id="filter-all" class="filter-btn active">All</button>
+          <button id="filter-active" class="filter-btn">Pending</button>
+          <button id="filter-completed" class="filter-btn">Completed</button>
+        </div>
+
+        <div class="list-area">
+          <ul id="task-list" class="task-list" aria-live="polite">
+          </ul>
+          <div id="empty-state" class="empty-state">
+            No tasks yet — add your first one!
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+      integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+@media (min-width: 640px) {
+  .header-inner {
+    padding: 6px 0;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+  .todo-card {
+    padding: 20px;
+  }
+  .task-input {
+    font-size: 1.05rem;
+  }
+  .add-btn {
+    font-size: 1rem;
+  }
+}
+@media (min-width: 900px) {
+  .main-area {
+    padding: 36px 0 80px;
+  }
+  .todo-card {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}
